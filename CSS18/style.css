@@ -1,0 +1,144 @@
+
+
+body{
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column ;
+            background-image: url(bg3.jpg);
+            background-position: center;
+            background-size: cover;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+           
+        }
+        aside{
+            background-image: url(gd.jpg);
+            border-radius: 15px;
+            flex: 1;
+            background-color: rgb(222, 103, 103);
+            padding: 20px;
+            font-size: 1.5em;
+            color: white;
+        }
+        .layout{
+            display:flex;
+            flex: 1px;
+        }
+        main{
+            flex: 3;
+            padding: 20px;
+            font-size: 1.2em;
+        }
+           
+        footer{
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: darkred;
+            text-align: center;
+            border-radius: 15px;
+        }
+        h1{
+            text-align: center;
+            color: darkgrey;
+            background-color: black;
+            border-radius: 15px;
+        } 
+        p{
+            text-align: justify;
+        }
+        nav li{
+            display: inline-block ;
+        }
+        nav a {
+            text-decoration: none;
+            color: darkslategray;
+            font-weight:bolder;
+            margin: 10px;
+        }
+        nav{
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: aqua;
+            border-radius: 15px;
+        }
+
+        .cards{
+          margin: 30px;
+        }
+        .card-container{
+            display: flex;
+            gap: 20px;
+        }
+        .card{
+          background-color:rgba(148, 148, 148, 0.312);
+          padding: 20px;
+          border-radius: 20px;
+          flex: 1; 
+        }
+        form{
+            display:flex ;
+            flex-direction:column ;
+            gap: 10px;
+         
+        }
+        input,textarea{
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid darkgreen
+        }
+        button{
+            background-color: darkgreen;
+            color: white;
+            padding: 10px;
+            border: 10px;
+            border-radius: 8px;
+        }
+        .contato form{
+            max-width: 400px;
+            margin: auto;
+            margin-top:40px;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.438);
+            border-radius: 15px;
+            color: white;
+        }
+        .contato h2{
+            text-align: center;
+            color: white;
+        }
+        .sobre{
+           margin-top:40px;
+           padding: 30px;
+           background:rgba(255, 255, 255, 0.337);
+           border-radius: 15px;
+           text-align: center;
+        }
+        .sobre p{
+            max-width: 600px;
+            margin: 20px auto;
+            
+        }
+        .stats{
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+
+        }
+        .stat{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 150px;
+        }
+        .stat h3{
+            font-size: 30px;
+            margin: 0;
+            color: darkred;
+
+        }
+        .label{
+
+        }

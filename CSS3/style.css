@@ -1,0 +1,19 @@
+body{
+        background-color: lightyellow;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+    }
+h1{
+        color:violet;
+        background-color:aqua;
+        font-family: 'Times New Roman', Times, serif;
+
+    }
+h2{
+        color: orange;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+p{
+        text-align: justify;
+       font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
